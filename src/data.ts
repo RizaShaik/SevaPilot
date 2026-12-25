@@ -1,5 +1,5 @@
 // ============================================================
-// ProofPilot — Data: Requirements & Demo Scenarios
+// SevaPilot — Data: Requirements & Demo Scenarios
 // Demo scenarios are NEVER auto-loaded; user must click "Load Demo"
 // ============================================================
 

@@ -128,7 +128,7 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <span className="footer-brand">ProofPilot</span>
+        <span className="footer-brand">SevaPilot</span>
         <span className="footer-text">
           Build Fast with AI · Prototype — not production software
         </span>

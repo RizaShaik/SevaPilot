@@ -199,7 +199,7 @@ const UploadPanel: React.FC<UploadPanelProps> = ({ documents, onDocumentsChange,
         <div>
           <div className="fix-panel-title">📤 Upload Corrected Documents</div>
           <div className="fix-panel-subtitle">
-            Upload the correct documents, then run ProofPilot Check again to update your results.
+            Upload the correct documents, then run SevaPilot Check again to update your results.
           </div>
         </div>
         <button className="btn btn-ghost btn-sm" onClick={onClose}>✕ Close</button>
@@ -268,10 +268,10 @@ const UploadPanel: React.FC<UploadPanelProps> = ({ documents, onDocumentsChange,
 
       <div className="fix-panel-footer">
         <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-          After updating documents, click "Run ProofPilot Check" to re-verify.
+          After updating documents, click "Run SevaPilot Check" to re-verify.
         </div>
         <button className="btn btn-primary" id="run-recheck-btn" onClick={() => { onClose(); onRecheck(); }}>
-          🔍 Run ProofPilot Check →
+          🔍 Run SevaPilot Check →
         </button>
       </div>
     </div>

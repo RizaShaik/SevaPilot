@@ -57,7 +57,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onStart }) => {
           </h1>
 
           <p className="hero-subtitle">
-            ProofPilot is an AI-assisted pre-submission verification copilot that
+            SevaPilot is an AI-assisted pre-submission verification copilot that
             catches missing documents, eligibility failures, inconsistencies, and
             expired documents — before they get you rejected.
           </p>
@@ -103,7 +103,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onStart }) => {
           }}
         >
           <div style={{ fontSize: '1.15rem', color: 'var(--text-primary)', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.6 }}>
-            "ProofPilot moves application verification from{' '}
+            "SevaPilot moves application verification from{' '}
             <span style={{ color: 'var(--error)', fontWeight: 700 }}>reactive rejection</span>
             {' '}to{' '}
             <span style={{ color: 'var(--success)', fontWeight: 700 }}>proactive prevention</span>."
@@ -115,7 +115,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onStart }) => {
         <div className="section-label">What We Check</div>
         <h2 className="section-title">Complete verification, before submission</h2>
         <p className="section-desc">
-          ProofPilot runs 9 automated verification checks across eligibility,
+          SevaPilot runs 9 automated verification checks across eligibility,
           documents, validity, and data consistency.
         </p>
         <div className="features-grid">

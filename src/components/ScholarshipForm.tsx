@@ -397,7 +397,7 @@ const ScholarshipForm: React.FC<ScholarshipFormProps> = ({
               🎭 Load Demo Scenario
             </button>
             <button className="btn btn-primary" id="verify-btn" onClick={handleSubmit}>
-              🔍 Run ProofPilot Check →
+              🔍 Run SevaPilot Check →
             </button>
           </div>
         </div>
@@ -649,7 +649,7 @@ const ScholarshipForm: React.FC<ScholarshipFormProps> = ({
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10, marginTop: 8 }}>
             <button className="btn btn-ghost" onClick={onBack}>← Back</button>
             <button className="btn btn-primary" id="verify-bottom-btn" onClick={handleSubmit}>
-              🔍 Run ProofPilot Check →
+              🔍 Run SevaPilot Check →
             </button>
           </div>
         </div>

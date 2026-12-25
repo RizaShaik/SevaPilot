@@ -74,7 +74,7 @@ const SuccessPage: React.FC<SuccessPageProps> = ({ report, application, onStartO
           maxWidth: 500,
           margin: '0 auto 32px',
         }}>
-          "ProofPilot moves application verification from reactive rejection to proactive prevention."
+          "SevaPilot moves application verification from reactive rejection to proactive prevention."
         </div>
 
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -94,7 +94,7 @@ const SuccessPage: React.FC<SuccessPageProps> = ({ report, application, onStartO
         </div>
 
         <p style={{ marginTop: 24, fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-          Verified by ProofPilot · MHTECHIN Innovation Challenge 2026 · Prototype Demo
+          Verified by SevaPilot · MHTECHIN Innovation Challenge 2026 · Prototype Demo
         </p>
       </div>
     </div>

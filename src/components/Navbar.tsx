@@ -11,7 +11,7 @@ const Navbar: React.FC<NavbarProps> = ({ onLogoClick }) => {
       <div className="navbar-brand" onClick={onLogoClick} role="button" tabIndex={0}>
         <div className="navbar-logo">🛡️</div>
         <div>
-          <div className="navbar-title">ProofPilot</div>
+          <div className="navbar-title">SevaPilot</div>
           <div className="navbar-subtitle">Application Verification Copilot</div>
         </div>
       </div>

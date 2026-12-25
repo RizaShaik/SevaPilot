@@ -118,7 +118,7 @@ const AIChat: React.FC<AIChatProps> = ({ report }) => {
       <div className="ai-chat-header">
         <div className="ai-avatar">✨</div>
         <div>
-          <div className="ai-chat-title">Ask ProofPilot</div>
+          <div className="ai-chat-title">Ask SevaPilot</div>
           <div className="ai-chat-subtitle">AI-assisted verification explainer</div>
         </div>
         <span className="tag tag-info" style={{ marginLeft: 'auto' }}>Deterministic</span>
